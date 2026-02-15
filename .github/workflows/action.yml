@@ -1,0 +1,14 @@
+name: My First GitHub Action
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 21f1003854@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
+
+      - name: Show date
+        run: date
